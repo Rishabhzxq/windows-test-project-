@@ -7,7 +7,8 @@ jobs:
   test:
     runs-on: windows-latest
     steps:
-      - name: Check Windows
-        run: |
-          echo Windows environment is running!
-          python --version
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Run DM Simulator
+        run: python spam_simulator.py
