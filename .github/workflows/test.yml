@@ -1,0 +1,13 @@
+name: Windows Test
+
+on:
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: windows-latest
+    steps:
+      - name: Check Windows
+        run: |
+          echo Windows environment is running!
+          python --version
